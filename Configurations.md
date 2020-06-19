@@ -1,0 +1,138 @@
+# The configuration
+
+**_WARN:_ Some lines are specific to Negativity 1.9 which is NOT available at the time that i write this line.**
+
+## Common config
+
+At the top of the file, you have some important config :
+- 'log_alerts' : Enable or disable the log of alert (in file /Negativity/user/proof/)
+- 'log_alerts_in_console' : See (or not) the alert in console
+- 'tps_alert_stop' : The minimum of Tick Per Seconds (TPS) needed to send alert. A server work perfectly at 20 TPS.
+- 'time_between_report' : The time (in milliseconds) between 2 report (to prevent command spam)
+- 'time_between_alert' : The time (in milliseconds) between 2 message of alert. If more than one message have to be sent, they will be assemble in one. _(So, 'X seem to use Y' but 'X seem to use Y nb time')_
+
+## Manage command
+
+Sometimes, you can have conflict. Even if we have add 'n' before the commande, you can disable command.
+The alias are called AFTER real command. So, if another plugin use a command like /report, it will call it and not the /report negativity's alias.
+- report_command : Allow the /nreport (Alias: /report)
+- ban_command : Allow the /nban (Alias: /ban)
+- unban_command : Allow the /nunban (Alias: /unban)
+- kick_command : Allow the /nkick (Alias: /kick)
+- mod_command : Allow the /nmod (Alias: /mod)
+- lang_command : Allow the /nlang (Alias: /lang)
+
+## Database
+
+You have a database ? You can use it. How ?
+There is a "Database" section.
+Set "isActive" in the section to "true".
+The URL is like : "1.2.3.4/myDb" where 'myDb' is a schema which already exist (Negativity DON'T create it)
+User: the database user. Can be root or what ever you want. He just need permission to create table.
+Password: the user password.
+
+**Where use it ?** We will see it after.
+
+## Inventory config
+
+Negativity have custom GUI. There is some option :
+- 'inv_freeze_active' : To see (or not) the Freeze inventory when a mod freeze you. If enabled, you cannot quit it.
+- 'no_started_verif_cheat' : If true, you will see alert of cheat which are not in verification (so, with 'autoVerif: false', check below)
+- 'only_cheat_active' : If true, you will only see alert of active cheat.
+
+## Items bypass
+
+You have specific effect when someone right click with a paper ? No problem.
+You can add an item like that:
+`MY_ITEM:
+   when: WHEN
+   cheats: aCheat`
+Replace MY_ITEM by the bukkit name like COOKED_BEEF. Warn: On 1.12 and lower, you cannot add durability to make, for example, red wool
+When available:
+- always : All the time that the player hold the item
+- looking : The player is looking the specified block
+Finally, there is 'cheats'. You can separate them by ',' to disable multiple cheat.
+
+## Permission
+
+[More informations about it here](https://github.com/Elikill58/Negativity/wiki/Permissions)
+
+## Translation
+
+Here, you can edit the language. There is 2 ways :
+1) All player are in the same language. For this, you just have to change the default lang "default".
+2) Each player can config they own lang. For this, set "active" to true. Now, by default, all player will see the plugin in the default lang, but if you do /nlang you can see and change your lang.
+
+The provider is here to allow to developer to use their own custom system thanks to call:
+`TranslatedMessages.registerTranslationProviderFactory(String id, TranslationProviderFactory factory);`
+Then by setting "platform" to the specified ID.
+
+## Alert config
+
+If you can to run command when someone get alert, you want just to set "command.active" to true, then edit the command.
+We will run all command include in the list.
+The 'reliability_need' correspond to the reliability in the alert. The detection calcul the porcent of the reliability of the alert, and so you can make it high to be sure that the player is cheating.
+
+## Ban config
+
+Such as permission, [there is a config which explain everything about the bans here.](https://github.com/Elikill58/Negativity/wiki/Bans)
+
+### Suspect
+
+Will be removed in 1.9 (because it's useless).
+
+## Account storage
+
+You can save account data thanks to 2 ways:
+1) File, used by default. All data will be in /Negativity/user/
+2) Database. You have to enable it. We create the table for the account, and mae sure that you have the latest version.
+
+## Cheat config
+
+[Here](https://github.com/Elikill58/Negativity/wiki/Cheat), you can find the explaining of what are doing which cheat.
+
+- ping : The max player latency required to send alert. If he has a higher ping, the alert will be disabled.
+- exact_name : The display name of the cheat
+- isActive : Enable or disable the detection. We suggest to you to disable useless detection to keep ressources.
+- reliability_alert : The minimum of reliability needed to create alert
+- setBack : If true, we cancel the player action. For example, if the player get alert for Fly, we will teleport him on ground.
+- autoVerif : If true, the detection will be instantly activated. Else, you need to do /negativity verif <player> to enable the detection.
+- kick : If true, we will kick the player when he get alert.
+- alert_to_kick : The number of alert needed to be kicked.
+
+Some specific configuration, according to the cheat:
+### Forcefield
+
+The 'reach' is the distance, in block, before getting alert. Yes, the Reach cheat is include in Forcefield.
+ghost_disabled (if on false) make appear invisible fake player behind someone. If he hit us, it will get alert. (Disabled by default in Negativity 1.9)
+
+### NoFall
+
+When you fall and the setback option is enabled, you cannot be killed.
+But, you can enable it thanks to the 'kill' option. You can always edit the reliability need to kill him.
+Warn: the player will take the damage that we have to take. And we will edit the amount of damage according to the option. It's not automatic.
+
+### FastPlace
+
+You can edit the time between 2 block placed thanks to the 'time_2_place' option (default: 50). It's in milliseconds.
+
+### Chat
+
+The chat have an anti-insult. You can add every message that you want in the 'insults' section, and we will search it in the player message. You can add what you want, according to your country !
+Try to don't set message like 'ez' because they can be include in another word.
+
+## Special
+
+### MCLeak
+
+McLeak is a free service that give minecraft account, mostly use to cheat.
+When you do /negativity <player>, there is a wool (red or green) which represent if the player account is an MCLeak or not.
+You can kick them by setting "kick" to true.
+
+### Server Crash
+
+(Spigot only)
+(Require Negativity 1.9)
+We detect when someone try to crash your server. Even if it doesn't work (because sometimes it's fixed in the spigot update), you can kick or ban him.
+By default, we kick him but not ban.
+The 'ban_time' correspond to the time (in milliseconds) while the player will be banned. (Obvisouly, ou want to enable ban before)
