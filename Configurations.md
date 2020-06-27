@@ -1,7 +1,5 @@
 # The configuration
 
-**_WARN:_ Some lines are specific to Negativity 1.9 which is NOT available at the time that i write this line.**
-
 ## Common config
 
 At the top of the file, you have some important config :
@@ -13,14 +11,14 @@ At the top of the file, you have some important config :
 
 ## Manage command
 
-Sometimes, you can have conflict. Even if we have add 'n' before the commande, you can disable command.
+You can disable commands in "commands" section, specially to remove conflict.
 The alias are called AFTER real command. So, if another plugin use a command like /report, it will call it and not the /report negativity's alias.
-- report_command : Allow the /nreport (Alias: /report)
-- ban_command : Allow the /nban (Alias: /ban)
-- unban_command : Allow the /nunban (Alias: /unban)
-- kick_command : Allow the /nkick (Alias: /kick)
-- mod_command : Allow the /nmod (Alias: /mod)
-- lang_command : Allow the /nlang (Alias: /lang)
+- report : Allow the /nreport (Alias: /report)
+- ban : Allow the /nban (Alias: /ban)
+- unban : Allow the /nunban (Alias: /unban)
+- kick : Allow the /nkick (Alias: /kick)
+- mod : Allow the /nmod (Alias: /mod)
+- lang : Allow the /nlang (Alias: /lang)
 
 ## Database
 
@@ -77,10 +75,6 @@ The 'reliability_need' correspond to the reliability in the alert. The detection
 
 Such as permission, [there is a config which explain everything about the bans here.](https://github.com/Elikill58/Negativity/wiki/Bans)
 
-### Suspect
-
-Will be removed in 1.9 (because it's useless).
-
 ## Account storage
 
 You can save account data thanks to 2 ways:
@@ -96,15 +90,15 @@ You can save account data thanks to 2 ways:
 - isActive : Enable or disable the detection. We suggest to you to disable useless detection to keep ressources.
 - reliability_alert : The minimum of reliability needed to create alert
 - setBack : If true, we cancel the player action. For example, if the player get alert for Fly, we will teleport him on ground.
-- autoVerif : If true, the detection will be instantly activated. Else, you need to do /negativity verif <player> to enable the detection.
 - kick : If true, we will kick the player when he get alert.
 - alert_to_kick : The number of alert needed to be kicked.
+- check_in_verif : If true, we will check the cheat in verification. Else, it will not be showed (and calculated) in summary.
 
 Some specific configuration, according to the cheat:
 ### Forcefield
 
 The 'reach' is the distance, in block, before getting alert. Yes, the Reach cheat is include in Forcefield.
-ghost_disabled (if on false) make appear invisible fake player behind someone. If he hit us, it will get alert. (Disabled by default in Negativity 1.9)
+ghost_disabled (if on false) make appear invisible fake player behind someone. If he hit us, it will get alert.
 
 ### NoFall
 
@@ -132,7 +126,6 @@ You can kick them by setting "kick" to true.
 ### Server Crash
 
 (Spigot only)
-(Require Negativity 1.9)
 We detect when someone try to crash your server. Even if it doesn't work (because sometimes it's fixed in the spigot update), you can kick or ban him.
 By default, we kick him but not ban.
 The 'ban_time' correspond to the time (in milliseconds) while the player will be banned. (Obvisouly, ou want to enable ban before)
