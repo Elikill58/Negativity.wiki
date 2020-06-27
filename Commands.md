@@ -1,8 +1,13 @@
 # Negativity Commands
 
-## /negativity
+The alias will be used only if they is not another plugin that use the command.
 
-The main command.
+## /negativity
+_Alias: /neg & /n_
+
+The main command which have child commands:
+
+### <playerName>
 
 You can open the check menu of a player by specifying its name (e.g `/negativity elikill58`)
 
@@ -10,13 +15,14 @@ Permission: `negativity.negativity`
 
 ### verif
 
-Starts checking the given player for specific or all cheats. 
+Run a timed verification of player. We analyze player movement and make a summary before showing it to you.
 
 Permission: `negativity.verif`
 
-Usage: `/negativity verif <player> [cheats...]`
+Usage: `/negativity verif <player> [duration] [cheats...]`
 - `player` is the player to check
-- `cheats` is the list of cheats to test the player for. If ignored it will test for all cheats
+- `duration` is the time of the verification, in seconds. Default: 10 seconds
+- `cheats` is the list of cheats to test the player for. If empty, it will test for all cheats
 
 ### reload
 
@@ -38,20 +44,23 @@ The current files are backed up in `lang_backup` or `messages_backup`, depending
 
 Permission: `negativity.managecheat` (`negativity.admin` for proxies)
 
-## /lang
+## /nlang
+_Alias: lang_
 
 Changes your language. Only usable if translations are enabled.
 
 Permission: `negativity.lang`
 Usage: `/lang <language>`
 
-## /mod
+## /nmod
+_Alias: mod_
 
 Opens the mod menu.
 
 Permission: `negativity.mod`
 
-## /report
+## /nreport
+_Alias: report_
 
 Allows users to send reports to the staff. Must be enabled in the configuration.
 
@@ -65,7 +74,8 @@ Usage: `/report <player> <reason>`
 - `player` the player to report
 - `reason` the reason of the report
 
-## /negkick
+## /nkick
+_Alias: kick_
 
 Kicks a player for a given reason.
 
@@ -74,7 +84,8 @@ Usage: `/negkick <player> <reason>`
 - `player` the player to kick
 - `reason` the reason to display
 
-## /negban
+## /nban
+_Alias: ban_
 
 Bans a player temporarily or definitively.
 
@@ -92,11 +103,12 @@ Usage: `/nban <player> <definitive | duration> <reason>`
   - `y` years
 - `reason` the text displayed when the player is banned and when they attempt to connect when still banned
 
-## /negunban
+## /nunban
+_Alias: unban_
 
 Revokes the ban of a player
 
 Permission: `negativity.unban`
 Alias: `nunban`
-Usage: `/negunban <player>`
+Usage: `/nunban <player>`
 - `player` the name of a banned player
