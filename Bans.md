@@ -86,7 +86,12 @@ Uses [MaxBans](https://dev.bukkit.org/projects/maxbans).
 ID: `advancedban`
 Platform: Spigot
 
-Uses [AdvancedBan](https://www.spigotmc.org/resources/advancedban.8695/).
+Uses [AdvancedBan](https://www.spigotmc.org/resources/8695/).
+
+ID: `LiteBans`
+Platform: Spigot
+
+Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
 
 ### Sponge
 
