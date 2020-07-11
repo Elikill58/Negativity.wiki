@@ -129,3 +129,14 @@ You can kick them by setting "kick" to true.
 We detect when someone try to crash your server. Even if it doesn't work (because sometimes it's fixed in the spigot update), you can kick or ban him.
 By default, we kick him but not ban.
 The 'ban_time' correspond to the time (in milliseconds) while the player will be banned. (Obvisouly, ou want to enable ban before)
+
+### Invalid Name
+
+Some people can have invalid name thanks to crack client. They can crash other client when they try to run command with invalid character.
+Invalid name example: §cElikill58. The "§" is not allowed.
+The 'ban_time' correspond to the time (in milliseconds) while the player will be banned. (Obvisouly, ou want to enable ban before)
+
+### Max player/IP
+
+To prevent multiple account from same IP, you can kick people when there is too many player on same IP.
+By default, the third account will be kicked.
