@@ -88,7 +88,7 @@ Platform: Spigot
 
 Uses [AdvancedBan](https://www.spigotmc.org/resources/8695/).
 
-ID: `LiteBans`
+ID: `litebans`
 Platform: Spigot
 
 Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
