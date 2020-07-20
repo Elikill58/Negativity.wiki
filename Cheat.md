@@ -119,6 +119,10 @@ Allow you to walk on a wall like you walk on ground.
 
 Teleport player on player, like if they have jump, but more than 1 block.
 
+**Timer :**
+
+Make the player game faster. Exactly like the player was in temporal loop, which make it does 1 minute in 10 seconds for other
+
 **XRay :**
 
-You only see diamond, emerald, iron, gold, restone and lapis. All other blocks are just transparent.
+You only see diamond, emerald, iron, gold, restone and lapis (and other important block like spawner or new ore). All other blocks are just transparent.
