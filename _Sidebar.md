@@ -6,6 +6,7 @@ Welcome to Negativity's wiki !
 - [[Permissions]]
 - [[Commands]]
 - [[Bans]]
+- [Set back (v2)](https://github.com/Elikill58/Negativity/wiki/setBack)
 - [API](https://github.com/Elikill58/Negativity/wiki/API)
   - Events 
     - [Events for v1](https://github.com/Elikill58/Negativity/wiki/Events-(v1))
