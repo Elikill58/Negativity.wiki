@@ -62,3 +62,17 @@ When you are using **custom**, you have to set the vector yourself. You need to 
 Example :
 - `teleport:down:5` : Teleport player 5 block below.
 - `teleport:custom:0,5,8` : Teleport player 5 block up and 8 block in Z direction.
+
+## Value Editor
+
+Type: `value_editor`
+
+This setBack option enable you to edit some player's value. The key can be either :
+
+- `gamemode` : Edit the player gamemode. The the new one to the value.
+- `velocity` : Set a new velocity. The value is the new vector in this format: `x,y,z`.
+- `damage` : Damage the player. The value is the amount of damage. (can be with a comma).
+
+Example :
+- `value_editor:gamemode:specator` : Set the player to spectator
+- `value_editor:damage:2` : Remove 1 hearth to player
