@@ -8,7 +8,7 @@ _This subsystem is only used by Spigot and Sponge plugins, the proxy plugins do 
 
 ## Configuration
 
-The ban subsystem configuration is located in the main config file (`config.yml` or `config.conf`), and is quite simple:
+The ban subsystem configuration is located in the main config file (`config.yml` or `config.conf`) or in `bans.yml` for v2, and is quite simple:
 - `active`: the main 'switch' of the subsystem, if `true` ban-related commands of the plugins can be used and
  players may be banned automatically for cheating (if they fulfill configurable conditions). Defaults to `false`
 - `processor`: the ID of the processor to use. Processors are used to execute and fetch bans. Defaults to `file`
@@ -20,12 +20,65 @@ The ban subsystem configuration is located in the main config file (`config.yml`
 - `alert_need`: the number of alerts for the same cheat required before trying banning the player. Defaults to `10`
 - `def.time`: the number of bans for a player before banning him definitely. Defaults to `2`
 
+## Alt account (reserved to v2)
+
+If a player have been banned, you can prevent alt/multiples accounts.
+
+To add an action, you have to create new section on `alt` part of ban config.
+
+The key have to be the number of account needed to show. For example, if you set 3, the third account to log in will run the action.
+You don't have to set all account number. If you set only 2, and player have 3 accounts, it will run the action of 2 (near lower account).
+If you set `1`, it will be showed for all account.
+
+Available actions :
+- `alert` : send message to alt account
+- `alert_mod` : send message to all mod (= ShowAlert permission)
+- `ban` : Automatically ban alt account
+- `ban_all` : Ban all alt (just logged and all other previous). *Warn: this is not available with all bans processor.*
+
+You have to set the sent message by using `message: "My message"`.
+For message, it's used for direct send (not translated, just colored).
+For ban, it's used as reason.
+
+About ban, you can set if it's definitive with `def: true`, or set the time thanks to `time: 1000` (here, ban 1 second).
+
+You also can set conditions to run the action.
+To do it, use :
+
+```
+condition:
+   warning: 1
+```
+
+Now, there is only a check of amount of warn.
+
+Finally, this is an example :
+
+```
+4:
+    action: ban
+    message: "Alt unauthorized"
+    # the time of the ban in milliseconds.
+    # set '-1' or "def: true" for definitive ban
+    time: 360000
+    # condition to be banned
+    # Get Warn and Violation from ALL account
+    condition:
+      # Need at least 30 warn
+      warning: 30
+```
+
 ## Processors
+
+Like each processor have own working system, some of them don't have some features.
+
+The "BanAll" indicator, show you if the processor is compatible with alt ban system.
 
 ### File
 
 ID: `file`
 Platform: All
+BanAll: Not yet.
 
 Stores bans on the local filesystem. Useful if you only have one server.
 
@@ -36,6 +89,7 @@ Its configuration is located in the main config file, under `ban.file`:
 
 ID: `database`
 Platform: All
+BanAll: Yes.
 
 Stores bans in a database. Requires a valid database configuration.
 
@@ -46,6 +100,7 @@ Its configuration is located in the main config file, under `ban.database`:
 
 ID: `command`
 Platform: All
+BanAll: Unknow.
 
 Executes bans via custom commands. Since this one only uses commands it does not support logged bans.
 
@@ -71,6 +126,7 @@ Each command can contain the following placeholders:
 
 ID: `bukkit`
 Platform: Spigot
+BanAll: No.
 
 Uses Bukkit's ban system (which by extension is vanilla's one).
 
@@ -78,6 +134,7 @@ Uses Bukkit's ban system (which by extension is vanilla's one).
 
 ID: `maxbans`
 Platform: Spigot
+BanAll: Yes.
 
 Uses [MaxBans](https://dev.bukkit.org/projects/maxbans).
 
@@ -85,11 +142,15 @@ Uses [MaxBans](https://dev.bukkit.org/projects/maxbans).
 
 ID: `advancedban`
 Platform: Spigot
+BanAll: No.
 
 Uses [AdvancedBan](https://www.spigotmc.org/resources/8695/).
 
+### LiteBans
+
 ID: `litebans`
 Platform: Spigot
+BanAll: Yes.
 
 Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
 
@@ -97,6 +158,7 @@ Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
 
 ID: `sponge`
 Platform: Sponge
+BanAll: No.
 
 Uses Sponge's BanService (which delegates to the vanilla system by default).
  Ban plugins usually provide their own service implementation.
