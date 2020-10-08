@@ -68,7 +68,7 @@ Finally, this is an example :
       warning: 30
 ```
 
-## Ban Inventory
+## Ban Inventory (reserved to v2)
 
 In `/negativity <player>` menu, there is an anvil which enable mod to ban (need permission to do /nban).
 
