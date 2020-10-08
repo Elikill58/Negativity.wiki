@@ -68,6 +68,37 @@ Finally, this is an example :
       warning: 30
 ```
 
+## Ban Inventory
+
+In `/negativity <player>` menu, there is an anvil which enable mod to ban (need permission to do /nban).
+
+This inventory is a shortcut to nban command, which default configuration.
+
+For example, if you want to ban player for Insult 2h, you just have to configure an item in this inventory and not have to write the full command.
+
+To configure it, there is a "sanctions" section.
+
+Example:
+```
+# The key is not specially used
+cheat:
+  # the name is used as item's name and also as the reason
+  name: "&4Cheat"
+  # the material of item in inventory
+  material: RED_BANNER
+  # the slot in the inventory
+  slot: 1
+  # Message sent to player who ban other
+  message: "&6%name% &ahave been banned for %reason%"
+  # The command which have to be done (Command used by console, so it have to be enabled for it)
+  command: "nban %name% 30d Cheat."
+  # (optional) the permission to see and use this item.
+  # If is empty, it will be available for everyone which can access to this inventory
+  permission: "negativity.sanction.cheat"
+```
+
+If you want to see different item according to permission, you can set multiple item at the same slot. There will be only the last item which is permitted for the player.
+
 ## Processors
 
 Like each processor have own working system, some of them don't have some features.
