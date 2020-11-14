@@ -91,6 +91,10 @@ Make you walk on cobweb exactly like on ground
 
 Remove lot of block around her at the same time.
 
+**PingSpoof :**
+
+Fake the player ping.
+
 **Phase :**
 
 Make you walking ON blocks (or pass through it).
