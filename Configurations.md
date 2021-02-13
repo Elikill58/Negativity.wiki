@@ -42,13 +42,21 @@ Negativity have custom GUI. There is some option :
 
 You have specific effect when someone right click with a paper ? No problem.
 You can add an item like that:
+
 `MY_ITEM:
    when: WHEN
    cheats: aCheat`
-Replace MY_ITEM by the bukkit name like COOKED_BEEF. Warn: On 1.12 and lower, you cannot add durability to make, for example, red wool
+
+Replace MY_ITEM by the bukkit name like COOKED_BEEF. Warn: On 1.12 and lower, you cannot add durability to make, for example, red wool.
+
 When available:
 - always : All the time that the player hold the item
+- right_click : Each right click
+- left_click : Each left click
 - looking : The player is looking the specified block
+- below : The block below the player
+- Need more ? Open [new issue](https://github.com/Elikill58/Negativity/issues/new?assignees=&labels=&template=feature_request.md&title=)
+
 Finally, there is 'cheats'. You can separate them by ',' to disable multiple cheat.
 
 ## Permission
