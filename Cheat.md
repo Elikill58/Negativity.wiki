@@ -4,9 +4,13 @@ This is a list of all cheat detected by Negativity, how it works and how to see 
 
 Allow to jump on the air.
 
+**AirPlace :**
+
+Allow to place block on air or next to liquid (instead of replace liquid).
+
 **Anti-Knockback / Velocity / KB-Reduceur :**
 
-Alow you to don't flinch when you get hitting with object enchanted knockback . Feared in pitchout but very easy to see. Warning: some people don't move because of lag, because it's the player that send his position, so the server wait where the player got.
+Allow you to don't flinch when you get hitting with object enchanted knockback . Feared in pitchout but very easy to see. Warning: some people don't move because of lag, because it's the player that send his position, so the server wait where the player got.
 
 **AntiPotion :**
 
