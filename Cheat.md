@@ -67,6 +67,9 @@ _In Negativity, both are together, but there is a different between us_
 KillAura make the player rotating to attack the player, and sometimes it contains "Reach" to hit someone at 5 or more blocks.
 ForceField simplify the attack. It allow to hit multiple entities at the same times without looking her.
 
+**GroundSpoof :**
+Fake ground value of player to prevent fall damage or other features. Used for NoFall, Fly ...
+
 **InventoryMove :**
 
 When you walk/sprint, you can open and click on your inventory (and always walk/sprint).
