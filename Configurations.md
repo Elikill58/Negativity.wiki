@@ -23,11 +23,12 @@ The alias are called AFTER real command. So, if another plugin use a command lik
 ## Database
 
 You have a database ? You can use it. How ?
-There is a "Database" section.
+There is a `Database` section.
 Set "isActive" in the section to "true".
-The URL is like : "1.2.3.4/myDb" where 'myDb' is a schema which already exist (Negativity DON'T create it)
-User: the database user. Can be root or what ever you want. He just need permission to create table.
-Password: the user password.
+
+The URL is like : `1.2.3.4/myDb` where 'myDb' is a schema which already exist (Negativity DON'T create it).
+
+User: the database user. Can be root or what ever you want. He just need permission to create table. Password: the user password.
 
 **Where use it ?** We will see it after.
 
@@ -43,9 +44,11 @@ Negativity have custom GUI. There is some option :
 You have specific effect when someone right click with a paper ? No problem.
 You can add an item like that:
 
-`MY_ITEM:
+```
+MY_ITEM:
    when: WHEN
-   cheats: aCheat`
+   cheats: aCheat
+```
 
 Replace MY_ITEM by the bukkit name like COOKED_BEEF. Warn: On 1.12 and lower, you cannot add durability to make, for example, red wool.
 
@@ -75,8 +78,9 @@ Then by setting "platform" to the specified ID.
 
 ## Alert config
 
-If you can to run command when someone get alert, you want just to set "command.active" to true, then edit the command.
+If you can to run command when someone get alert, you want just to set `command.active` to true, then edit the command.
 We will run all command include in the list.
+
 The 'reliability_need' correspond to the reliability in the alert. The detection calcul the porcent of the reliability of the alert, and so you can make it high to be sure that the player is cheating.
 
 ## Ban config
