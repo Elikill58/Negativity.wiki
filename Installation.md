@@ -1,6 +1,6 @@
 This is a tutorial about the installation of Negativity.
 
-# Pre-requis
+# Requirements
 
 Download the latest Negativity version ([Free (v1)](https://www.spigotmc.org/resources/48399/) | [Premium (v2)](https://www.spigotmc.org/resources/86874/)).
 
@@ -44,7 +44,7 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 
 # Proxy configuration instructions
 
-To show alert, people need the permission `negativity.alert` by default (you can change it in config). You can config it with plugin like [LuckPerms](https://www.spigotmc.org/resources/28140/)
+To show alert, people need the permission `negativity.alert` by default (you can change it in config ([wiki of permissions](https://github.com/Elikill58/Negativity/wiki/Permissions))). You can config it with plugin like [LuckPerms](https://www.spigotmc.org/resources/28140/)
 
 Negativity has a ban system. To use it, you have to set `processor: "proxy"` on the configuration of all connected server of your proxy. Then, you will be able to config it such as explain in the [ban wiki](https://github.com/Elikill58/Negativity/wiki/Bans)
 
@@ -53,3 +53,5 @@ Negativity has a ban system. To use it, you have to set `processor: "proxy"` on 
 By default, you will create alert without kick/cancellation of your cheat. To manage of all them, you can check the [config wiki](https://github.com/Elikill58/Negativity/wiki/Configurations).
 
 For ban, if you are on proxy, you have to set `processor: "proxy"`. Else, you have to check the [ban wiki](https://github.com/Elikill58/Negativity/wiki/Bans)
+
+Finally, you can check permission to manage player, change config or just see alert in the [permissions wiki](https://github.com/Elikill58/Negativity/wiki/Permissions)
