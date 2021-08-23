@@ -12,7 +12,7 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 
 2) Restart the server. The folder `plugins/Negativity` should appear, with all config files.
 
-3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#Configurations-instructions)
+3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#configuration-instructions)
 
 # Install on Sponge
 
@@ -20,7 +20,7 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 
 2) Restart the server. The folder `config/Negativity` should appear, with all config files.
 
-3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#Configurations-instructions)
+3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#configuration-instructions)
 
 # Install on Bungeecord
 
@@ -28,9 +28,9 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 
 2) Restart the server. The folder `plugins/BungeeNegativity` should appear, with all config files.
 
-3) Now, go all all connected servers **which have to detect cheat** and, for all of them, follow [Spigot installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-spigot) or [Sponge installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-sponge). For servers where you don't want to detect cheater, you can just ignore it.
+3) Now, go all all connected servers **which have to detect cheat** and, for all of them, follow [Spigot installation](https://github.com/Elikill58/Negativity/wiki/Installation#install-on-spigot-or-fork-like-paperpurpur) or [Sponge installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-sponge). For servers where you don't want to detect cheater, you can just ignore it.
 
-4) Finally, you can follow [Proxy configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#Proxy-configurations-instructions)
+4) Finally, you can follow [Proxy configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#proxy-configuration-instructions)
 
 # Install on Velocity
 
@@ -38,9 +38,9 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 
 2) Restart the server. The folder `plugins/Negativity` should appear, with all config files.
 
-3) Now, go all all connected servers **which have to detect cheat** and, for all of them, follow [Spigot installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-spigot) or [Sponge installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-sponge). For servers where you don't want to detect cheater, you can just ignore it.
+3) Now, go all all connected servers **which have to detect cheat** and, for all of them, follow [Spigot installation](https://github.com/Elikill58/Negativity/wiki/Installation#install-on-spigot-or-fork-like-paperpurpur) or [Sponge installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-sponge). For servers where you don't want to detect cheater, you can just ignore it.
 
-4) Finally, you can follow [Proxy configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#Proxy-configurations-instructions)
+4) Finally, you can follow [Proxy configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#proxy-configuration-instructions)
 
 # Proxy configuration instructions
 
