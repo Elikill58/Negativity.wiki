@@ -2,6 +2,7 @@ Welcome to Negativity's wiki !
 
 - [[Home]]
 - [[Cheat]]
+- [[Installation]]
 - [[Configurations]]
 - [[Permissions]]
 - [[Commands]]
