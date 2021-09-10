@@ -20,6 +20,13 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 
 2) Restart the server. The folder `config/Negativity` should appear, with all config files.
 
+### If it doesn't
+(server crash at startup):
+
+- Open `Negativity.jar` as archive ZIP
+- Remove `com/elikill58/spigot17` folder
+- Restart the server
+
 3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#configuration-instructions)
 
 # Install on Bungeecord
