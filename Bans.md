@@ -195,3 +195,22 @@ Uses Sponge's BanService (which delegates to the vanilla system by default).
  Ban plugins usually provide their own service implementation.
 
 However, it has the drawback of not supporting logged bans.
+
+### I want my own processor !
+
+You can use [command processor](https://github.com/Elikill58/Negativity/wiki/Bans#command) if you don't have lot of time.
+
+To make your own, follow those steps :
+
+1) Create your own ban processor.
+
+It should implement `com.elikill58.negativity.universal.ban.processor.BanProcessor`'s java interface.
+
+2) Register this processor into Negativity :
+```java
+BanProcessor myProcess = ...;
+BanManager.registerProcessor("myprocessor", myProcess);
+```
+3) In config, change `processor: "file"` pour `processor: "myprocessor"`.
+
+("myprocessor" is what you wrote as plugin ID in `registerProcessor`)
