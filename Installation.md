@@ -24,7 +24,7 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 (server crash at startup):
 
 - Open `Negativity.jar` as archive ZIP
-- Remove `com/elikill58/spigot17` folder
+- Remove all `com/elikill58/spigot<Number>` folder such as `com/elikill58/spigot17`, `com/elikill58/spigot18`...
 - Restart the server
 
 3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#configuration-instructions)
