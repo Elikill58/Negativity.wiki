@@ -108,7 +108,7 @@ The "BanAll" indicator, show you if the processor is compatible with alt ban sys
 ### File
 
 ID: `file`
-Platform: All
+Platform: All.
 BanAll: Not yet.
 
 Stores bans on the local filesystem. Useful if you only have one server.
@@ -119,7 +119,7 @@ Its configuration is located in the main config file, under `ban.file`:
 ### Database
 
 ID: `database`
-Platform: All
+Platform: All.
 BanAll: Yes.
 
 Stores bans in a database. Requires a valid database configuration.
@@ -130,7 +130,7 @@ Its configuration is located in the main config file, under `ban.database`:
 ### Command
 
 ID: `command`
-Platform: All
+Platform: All.
 BanAll: Unknow.
 
 Executes bans via custom commands. Since this one only uses commands it does not support logged bans.
@@ -156,7 +156,7 @@ Each command can contain the following placeholders:
 ### Bukkit
 
 ID: `bukkit`
-Platform: Spigot
+Platform: Spigot.
 BanAll: No.
 
 Uses Bukkit's ban system (which by extension is vanilla's one).
@@ -164,7 +164,7 @@ Uses Bukkit's ban system (which by extension is vanilla's one).
 ### MaxBans
 
 ID: `maxbans`
-Platform: Spigot
+Platform: Spigot.
 BanAll: Yes.
 
 Uses [MaxBans](https://dev.bukkit.org/projects/maxbans).
@@ -172,7 +172,7 @@ Uses [MaxBans](https://dev.bukkit.org/projects/maxbans).
 ### AdvancedBan
 
 ID: `advancedban`
-Platform: Spigot
+Platform: Spigot & Bungeecord.
 BanAll: No.
 
 Uses [AdvancedBan](https://www.spigotmc.org/resources/8695/).
@@ -180,15 +180,31 @@ Uses [AdvancedBan](https://www.spigotmc.org/resources/8695/).
 ### LiteBans
 
 ID: `litebans`
-Platform: Spigot
+Platform: Spigot & Bungeecord.
 BanAll: Yes.
 
 Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
 
+### DkBans
+
+ID: `dkbans`
+Platform: Spigot & Bungeecord.
+BanAll: Yes.
+
+Uses [DkBans](https://www.spigotmc.org/resources/52570/).
+
+### ProfessionalBans (reserved to v2)
+
+ID: `professionalbans`
+Platform: Spigot & Bungeecord.
+BanAll: Yes.
+
+Uses [ProfessionalBans](https://www.spigotmc.org/resources/63657/).
+
 ### Sponge
 
 ID: `sponge`
-Platform: Sponge
+Platform: Sponge.
 BanAll: No.
 
 Uses Sponge's BanService (which delegates to the vanilla system by default).
@@ -196,7 +212,7 @@ Uses Sponge's BanService (which delegates to the vanilla system by default).
 
 However, it has the drawback of not supporting logged bans.
 
-### I want my own processor !
+## I want my own processor !
 
 You can use [command processor](https://github.com/Elikill58/Negativity/wiki/Bans#command) if you don't have lot of time.
 
