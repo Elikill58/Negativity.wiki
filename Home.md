@@ -3,6 +3,7 @@ Welcome to the Negativity wiki!
 ## What is Negativity ?
 
 It's an anticheat. Its objective is to find cheaters, and ban them.
+
 A lot of things are configurable, and detections are improved continuously.
 
 ## Why does Negativity exist ?
@@ -11,7 +12,7 @@ Cheaters are playing on many servers every day. When working on my minecraft ser
 
 ## How are detection working ?
 
-Before adding a detection, i'm testing the behaviour of the player. When i detect something special, I add a detection for it.
+Before adding a detection, i'm testing the behaviour of the player. When I detect something special, I add a detection for it.
 
 ## Which cheats are detected ?
 
@@ -25,7 +26,19 @@ We recommend you to read it completely and edit everything you want. Make sure t
 
 ## I see a lot of permissions, I don't understand how it works, HELP !
 
-Read the [Permissions page](Permissions) (currently incomplete).
+Read the [Permissions page](Permissions).
+
+## I'm on sponge, and wtf ?
+
+Yes, the [Sponge Ore](https://ore.spongepowered.org/Elikill58/Negativity) is old. But it's for the free version (v1). Actually, it's just bug fix. No false flag :
+- Too few people on sponge. There is only 2 AntiCheat, [Guardian](https://github.com/connorhartley/guardiansponge) and my own. So, I'm 1st between 2, and the second isn't active since 2018...
+- The v2 (premium) support Sponge. Also, it will support sponge API 8, API 9 etc...
+
+**Why ? How that's possible ?**
+
+The complete system have been changed with v2. The objective is to have a common area which is run by the actual platform, that can be spigot, sponge 7, sponge 8, bungee etc... So we just have to change one things to fix all platforms (contrary to v1 where I should change everywhere).
+
+Conclusion: If you are on sponge, the premium version is waiting for you and already supported.
 
 ## Everything works !
 
