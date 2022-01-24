@@ -20,12 +20,19 @@ Firstly, you can disable a type by set `enabled` to false.
 
 You can use some placeholders in all messages :
 ```
- %name% : Name of the player which procude the message
- %uuid% : UUID of the player which procude the message
- %ip% : IP of the player which produce the message
- %date% : Date when the player procude the message
- %sender% : The sender of the message (such as banner or reporter)
+%name% : Name of the player which procude the message
+%uuid% : UUID of the player which procude the message
+%ip% : IP of the player which produce the message
+%date% : Date when the player procude the message
+%sender% : The sender of the message (such as banner or reporter)
+%ping% : The ping of the player
+%world% : The world of the player
+%server_name% : The name of the server where the player is
+%server_version% : Version of the server
+%player_version% : Version of the player
+%tps% : Actual server TPS
 ```
+(If one or more placeholders are not available, upgrade to newer version)
 
 So, this is all options :
 - `username` : The name used for the webhook sender.
@@ -38,7 +45,7 @@ But, what is embed ? This is an example:
 ![Embed discord example](https://media.discordapp.net/attachments/702581821212196987/805801111977853008/unknown.png)
 
 So, this is all embed options :
-- `color` : Color of the vertical line on the left. Can be red, green... or integer ([More infos](https://docs.oracle.com/javase/7/docs/api/java/awt/Color.html#getColor(java.lang.String)))
+- `color` : Color of the vertical line on the left. Should be an integer but write as string like `"65280"` for green ([More infos](https://docs.oracle.com/javase/7/docs/api/java/awt/Color.html#getColor(java.lang.String)))
 - `title` : The embed title
 - `description` : The main description of the message
 - `fields` : Configure all fields showed at the end of the message. (3/line max). This is all options for each fields :
