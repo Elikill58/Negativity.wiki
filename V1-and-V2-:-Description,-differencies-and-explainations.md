@@ -28,8 +28,10 @@ Such as we just have to change the "All Negativity features" to add check, detec
 | Actions (ban/kick) |      Commands only     |  Commands & Inventories   |
 |        Bans        |    9 bans processors   |     11 bans processors    |
 |  Set back options  |       Not editable     |         Customizable      |
+|   Sponge support   |   API 7 (not updated)  |        API 7 & API 8      |
 
 Reserved features for v2:
 - [Alt account](https://github.com/Elikill58/Negativity/wiki/Bans#alt-account-reserved-to-v2)
 - [Webhooks](https://github.com/Elikill58/Negativity/wiki/Webhook)
 - RedisBungee support
+- Sponge API 8 support
