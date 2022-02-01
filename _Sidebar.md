@@ -7,6 +7,7 @@ Welcome to Negativity's wiki !
 - [[Permissions]]
 - [[Commands]]
 - [[Bans]]
+- [v1 & v2: Full explaination](https://github.com/Elikill58/Negativity/wiki/V1-and-V2-:-Description,-differencies-and-explainations)
 - [Set back (v2)](https://github.com/Elikill58/Negativity/wiki/setBack)
 - [Webhook (v2)](https://github.com/Elikill58/Negativity/wiki/Webhook)
 - [API](https://github.com/Elikill58/Negativity/wiki/API)
