@@ -20,6 +20,21 @@ The ban subsystem configuration is located in the main config file (`config.yml`
 - `alert_need`: the number of alerts for the same cheat required before trying banning the player. Defaults to `10`
 - `def.time`: the number of bans for a player before banning him definitely. Defaults to `2`
 
+## Configuration for each cheat (reserved to v2)
+
+You can override the global configuration for each cheat. To do it, go in the cheat config file such as `xray.yml`, then add:
+```yml
+ban:
+  reliability_need: 95
+  some: "else"
+```
+Actually, this is all possible keys which can be overrided :
+- `active`: Disable ban for this cheat only
+- `time.calculator`: Work exactly as described before.
+- `reliability_need`: Defaults to `95`
+- `alert_need`: Defaults to `10`
+- `def.time`: Defaults to `2`
+
 ## Alt account (reserved to v2)
 
 If a player have been banned, you can prevent alt/multiples accounts.
