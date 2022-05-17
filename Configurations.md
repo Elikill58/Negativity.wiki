@@ -3,11 +3,11 @@
 ## Common config
 
 At the top of the file, you have some important config :
-- 'log_alerts' : Enable or disable the log of alert (in file /Negativity/user/proof/)
-- 'log_alerts_in_console' : See (or not) the alert in console
-- 'tps_alert_stop' : The minimum of Tick Per Seconds (TPS) needed to send alert. A server work perfectly at 20 TPS.
-- 'time_between_report' : The time (in milliseconds) between 2 report (to prevent command spam)
-- 'time_between_alert' : The time (in milliseconds) between 2 message of alert. If more than one message have to be sent, they will be assemble in one. _(So, 'X seem to use Y' but 'X seem to use Y nb time')_
+- `log_alerts` : Enable or disable the log of alert (in file /Negativity/user/proof/)
+- `log_alerts_in_console` : See (or not) the alert in console
+- `tps_alert_stop` : The minimum of Tick Per Seconds (TPS) needed to send alert. A server work perfectly at 20 TPS.
+- `time_between_report` : The time (in milliseconds) between 2 report (to prevent command spam)
+- `time_between_alert` : The time (in milliseconds) between 2 message of alert. If more than one message have to be sent, they will be assemble in one. _(So, 'X seem to use Y' but 'X seem to use Y nb time')_
 
 ## Manage command
 
@@ -97,14 +97,19 @@ You can save account data thanks to 2 ways:
 
 [Here](https://github.com/Elikill58/Negativity/wiki/Cheat), you can find the explaining of what are doing which cheat.
 
-- ping : The max player latency required to send alert. If he has a higher ping, the alert will be disabled.
-- exact_name : The display name of the cheat
-- isActive : Enable or disable the detection. We suggest to you to disable useless detection to keep ressources.
-- reliability_alert : The minimum of reliability needed to create alert
-- setBack : If true, we cancel the player action. For example, if the player get alert for Fly, we will teleport him on ground.
-- kick : If true, we will kick the player when he get alert.
-- alert_to_kick : The number of alert needed to be kicked.
-- check_in_verif : If true, we will check the cheat in verification. Else, it will not be showed (and calculated) in summary.
+- `ping` : The max player latency required to send alert. If he has a higher ping, the alert will be disabled.
+- `exact_name` : The display name of the cheat
+- `isActive` : Enable or disable the detection. We suggest to you to disable useless detection to keep ressources.
+- `reliability_alert` : The minimum of reliability needed to create alert
+- `setBack` : If true, we cancel the player action. For example, if the player get alert for Fly, we will teleport him on ground.
+- `kick` : If true, we will kick the player when he get alert.
+- `alert_to_kick` : The number of alert needed to be kicked.
+- `check_in_verif` : If true, we will check the cheat in verification. Else, it will not be showed (and calculated) in summary.
+
+### Bedrock config
+
+If you are using floodgate & geyser to support bedrock user, you have few options (actually one). In the `bedrock` section (not always in file), you can use:
+- `disabled`: Disabling all check for bedrock users
 
 Some specific configuration, according to the cheat:
 ### Forcefield
