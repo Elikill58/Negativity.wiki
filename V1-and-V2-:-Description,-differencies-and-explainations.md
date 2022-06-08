@@ -14,7 +14,9 @@ With v2, with RedNesto, we re-worked the structure of the plugin, to do somethin
 ```
 Spigot   <===>   Spigot Negativity  <==\
 Sponge 7 <===>  Sponge 7 Negativity <==\\
-Sponge 8 <===>  Sponge 8 Negativity <===>>==>  Negativity API  <===>   All Negativity features
+Sponge 8 <===>  Sponge 8 Negativity <===>\
+Sponge 9 <===>  Sponge 9 Negativity <====>>==>  Negativity API  <===>   All Negativity features
+Fabric   <===>   Fabric Negativity  <===>/
 Bungee   <===>   Bungee Negativity  <==//
 Velocity <===>  Velocity Negativity <==/
 ```
@@ -28,10 +30,11 @@ Such as we just have to change the "All Negativity features" to add check, detec
 | Actions (ban/kick) |      Commands only     |  Commands & Inventories   |
 |        Bans        |    9 bans processors   |     11 bans processors    |
 |  Set back options  |       Not editable     |         Customizable      |
-|   Sponge support   |   API 7 (not updated)  |        API 7 & API 8      |
+|   Sponge support   |   API 7 (not updated)  |        API 7, 8 & 9       |
 
 Reserved features for v2:
 - [Alt account](https://github.com/Elikill58/Negativity/wiki/Bans#alt-account-reserved-to-v2)
 - [Webhooks](https://github.com/Elikill58/Negativity/wiki/Webhook)
 - RedisBungee support
-- Sponge API 8 support
+- Sponge API 8 & 9 support
+- Fabric support
