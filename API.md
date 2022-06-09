@@ -1,6 +1,6 @@
 # General
 
-Negativity has an API.
+Negativity has an API. You can check javadoc [here](https://javadoc.negativity.fr/) (old = v1.10 or older).
 
 There is 2 major versions of API. Check below for more.
 
