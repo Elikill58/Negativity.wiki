@@ -10,13 +10,15 @@ There is currently only discord ...
 
 ## Discord
 
-Before starting, you need to create a new webhook on discord for the needed channel _(Right click on channel -> 'Edit channel' -> 'Manage webhook' -> 'New webhook')_
+Before starting, you need to create a new webhook on discord for the needed channel _(Right click on channel -> 'Edit channel' -> 'Manage webhook' -> 'New webhook')_. Then, put the URL into `url` value.
 
-Negativity will need the URL, which have to be set on `url` value.
+You can set a general cooldown between 2 messages from same player with `cooldown` (in millisecond). Set 0 to disable. (since 2.4.2)
 
-### Common area of all message type
+### Common behavior of all message type
 
 Firstly, you can disable a type by set `enabled` to false.
+
+You can change the cooldown for each type with `cooldown`. This override the global one -if specificied-. (since 2.4.2)
 
 You can use some placeholders in all messages :
 ```
