@@ -4,6 +4,8 @@ It's used to send message to others platforms at specific moments. For exemple, 
 
 To use it, enable it in config by setting `enable` to true.
 
+To check if they are working, use `/n webhook`.
+
 # Available webhooks types
 
 There is currently only discord ...
@@ -18,7 +20,7 @@ You can set a general cooldown between 2 messages from same player with `cooldow
 
 Firstly, you can disable a type by set `enabled` to false.
 
-You can change the cooldown for each type with `cooldown`. This override the global one -if specificied-. (since 2.4.2)
+You can change the cooldown for each type with `cooldown`. This override the global one _-if specificied-_. (since 2.4.2)
 
 You can use some placeholders in all messages :
 ```
@@ -44,7 +46,7 @@ So, this is all options :
 To add embed content, you have to create an `embed` section.
 But, what is embed ? This is an example:
 
-![Embed discord example](https://media.discordapp.net/attachments/702581821212196987/805801111977853008/unknown.png)
+![Embed discord example](https://user-images.githubusercontent.com/17381066/173872829-933f4627-7035-4432-a729-7db968bb0889.png)
 
 So, this is all embed options :
 - `color` : Color of the vertical line on the left. Should be an integer but write as string like `"65280"` for green ([More infos](https://docs.oracle.com/javase/7/docs/api/java/awt/Color.html#getColor(java.lang.String)))
@@ -64,24 +66,24 @@ So, this is all embed options :
 ### Alert
 
 Placeholders available for alert message only :
-- %cheat% : the cheat name
-- %amount% : Amount of alert made by player
-- %reliability% : Reliability of the cheat
+- `%cheat%` : the cheat name
+- `%amount%` : Amount of alert made by player
+- `%reliability%` : Reliability of the cheat
 
 ### Ban
 
 Placeholders available for report message only :
-- %reason% : The reason of the ban
+- `%reason%` : The reason of the ban
 
 ### Kick
 
 Placeholders available for kick message only :
-- %reason% : Name of the banned player
+- `%reason%` : Name of the banned player
 
 ### Report
 
 Placeholders available for report message only :
-- %reason% : Name of the banned player
+- `%reason%` : Name of the banned player
 
 ## Need new webhook ?
 
