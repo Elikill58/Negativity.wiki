@@ -20,7 +20,7 @@ Finally, you have to register this class to Negativity event manager :
 
 # Wow, there is a lot of events !
 
-Yes. Negativity as all of his own events, as `PlayerMoveEvent, `InventoryClickEvent` ... and not only cheaters one.
+Yes. Negativity as all of his own events, as `PlayerMoveEvent`, `InventoryClickEvent` ... and not only cheaters one.
 
 # How to call custom events ?
 
