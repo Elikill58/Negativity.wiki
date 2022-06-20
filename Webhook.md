@@ -39,9 +39,9 @@ You can use some placeholders in all messages :
 (If one or more placeholders are not available, upgrade to newer version)
 
 So, this is all options :
-- `username` : The name used for the webhook sender.
-- `content` : The content which is sent like a basic message
-- `avatar_url` : The avatar used for the message sender
+- `username` : The name used for the webhook sender. Default: "Negativity"
+- `content` : The content which is sent like a basic message. Default: ""
+- `avatar_url` : The avatar used for the message sender. Default: "https://www.spigotmc.org/data/resource_icons/86/86874.jpg"
 
 To add embed content, you have to create an `embed` section.
 But, what is embed ? This is an example:
@@ -64,6 +64,8 @@ So, this is all embed options :
     - `icon` : A link to the icon picture
 
 ### Alert
+
+For alert, there is a specific content possible: `content_first`. It's the `content` message, but showed only for the first time the player create webhook. It's made to write specific message, tag some roles or users. If not present, the `content` message will be used.
 
 Placeholders available for alert message only :
 - `%cheat%` : the cheat name
