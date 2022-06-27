@@ -12,6 +12,7 @@ The ban subsystem configuration is located in the main config file (`config.yml`
 - `active`: the main 'switch' of the subsystem, if `true` ban-related commands of the plugins can be used and
  players may be banned automatically for cheating (if they fulfill configurable conditions). Defaults to `false`
 - `processor`: the ID of the processor to use. Processors are used to execute and fetch bans. Defaults to `file`
+- `auto` : enable the automatic ban feature. Defaults to `false`
 - `time.calculator`: a JavaScript code snippet to compute the duration of a ban. It supports the following placeholders:
   - `%reliability%`: the reliability of the alert triggering the ban
   - `%alert%`: the number of alerts for the cheat of the alert
