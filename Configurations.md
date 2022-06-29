@@ -89,9 +89,17 @@ Such as permission, [there is a config which explain everything about the bans h
 
 ## Account storage
 
+You can save account data thanks to 3 ways:
+1) `file`: used by default. All data will be in `/Negativity/user/`
+2) `database`: You have to enable it. We create the table for the account, and made sure that you have the latest version.
+3) `void`: Don't save account *(not recommended)*.
+
+## Proof storage
+
 You can save account data thanks to 2 ways:
-1) File, used by default. All data will be in /Negativity/user/
-2) Database. You have to enable it. We create the table for the account, and mae sure that you have the latest version.
+1) `file`: used by default. All data will be in `/Negativity/user/proof/`
+2) `database`: You have to enable it. We create the table for the proofs, and made sure that you have the latest version.
+3) `void`: Don't save proof file.
 
 ## Cheat config
 
