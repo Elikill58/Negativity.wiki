@@ -215,6 +215,12 @@ ID: `professionalbans`
 Platform: Spigot & Bungeecord.
 BanAll: Yes.
 
+### UltraPunishments (reserved to v2 - since 2.4.2)
+
+ID: `ultrapunishments`
+Platform: Spigot.
+BanAll: Yes.
+
 Uses [ProfessionalBans](https://www.spigotmc.org/resources/63657/).
 
 ### Sponge
