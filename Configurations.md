@@ -50,15 +50,21 @@ MY_ITEM:
    cheats: aCheat
 ```
 
-Replace MY_ITEM by the bukkit name like COOKED_BEEF. Warn: On 1.12 and lower, you cannot add durability to make, for example, red wool.
+Replace MY_ITEM by the bukkit name like COOKED_BEEF. **Warn:** On 1.12 and lower, you cannot add durability to make, for example, red wool.
+
+Since 1.12.2 and for issue #322, you can add new field that will be checked. They are optional (not working on sponge for free)
+- `name`: Check for exact name of item
+- `unbreakable`: Boolean if the item has the same unbreakability state
+- `enchants`: List of all enchants ([1.8](https://helpch.at/docs/1.8/org/bukkit/enchantments/Enchantment.html), [1.19](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html)) like `enchants: [ "THORNS", "RIPTIDE" ]`
 
 When available:
-- always : All the time that the player hold the item
-- right_click : Each right click
-- left_click : Each left click
-- looking : The player is looking the specified block
-- below : The block below the player
-- Need more ? Open [new issue](https://github.com/Elikill58/Negativity/issues/new?assignees=&labels=&template=feature_request.md&title=)
+- `always` : All the time that the player hold the item
+- `right_click` : Each right click
+- `left_click` : Each left click
+- `looking` : The player is looking the specified block
+- `wearing` : Armor on the player (since v1.12.2)
+- `below` : The block below the player
+- Need more ? Open [new issue](https://github.com/Elikill58/Negativity/issues/new?assignees=Elikill58&labels=enhancement&template=feature_request.yml&title=Feature%3A+)
 
 Finally, there is 'cheats'. You can separate them by ',' to disable multiple cheat.
 
