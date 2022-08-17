@@ -10,6 +10,7 @@ Welcome to Negativity's wiki !
 - [v1 & v2: Full explaination](https://github.com/Elikill58/Negativity/wiki/V1-and-V2-:-Description,-differencies-and-explainations)
 - [Set back (v2)](https://github.com/Elikill58/Negativity/wiki/setBack)
 - [Webhook (v2)](https://github.com/Elikill58/Negativity/wiki/Webhook)
+- [Positivity (v2 - Web interface)](https://github.com/Elikill58/Negativity/wiki/Positivity)
 - [API](https://github.com/Elikill58/Negativity/wiki/API)
   - Events 
     - [Events for v1](https://github.com/Elikill58/Negativity/wiki/Events-(v1))
