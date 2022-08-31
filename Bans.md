@@ -4,7 +4,7 @@ Negativity has its own ban subsystem, it is flexible and can be used in two ways
 - manually, with commands
 - automatically, by banning a player when they have too many warns
 
-_This subsystem is only used by Spigot and Sponge plugins, the proxy plugins do not use it._
+_On v1, This subsystem is only used by Spigot and Sponge plugins, the proxy plugins do not use it._
 
 ## Configuration
 
