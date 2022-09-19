@@ -88,6 +88,7 @@ Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
 
 ID: `dkbans`
 Platform: All.
+Until: `2.5` (included)
 
 Uses [DkBans](https://www.spigotmc.org/resources/52570/).
 
