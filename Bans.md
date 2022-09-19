@@ -206,6 +206,7 @@ Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
 ID: `dkbans`
 Platform: Spigot & Bungeecord.
 BanAll: Yes.
+Until: `2.5` (included)
 
 Uses [DkBans](https://www.spigotmc.org/resources/52570/).
 
