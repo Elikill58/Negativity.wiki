@@ -4,30 +4,37 @@ This is a tutorial about the installation of Negativity.
 
 Download the latest Negativity version ([Free (v1)](https://www.spigotmc.org/resources/48399/) | [Premium (v2)](https://www.spigotmc.org/resources/86874/)).
 
-The same jar is used for __ALL platforms__. You just have to copy/paste the same file.
+The same jar is used for __ALL platforms__. You just have to copy/paste the same file. (except Sponge 7 for v2)
+
+**Don't forget [config instruction](https://github.com/Elikill58/Negativity/wiki/Installation#configuration-instructions) or [proxy config instruction](https://github.com/Elikill58/Negativity/wiki/Installation#proxy-configuration-instructions)**
 
 # Install on Spigot (or fork like Paper/Purpur/...)
 
-1) Put the jar on the `plugins` folder.
+Put the jar on the `plugins` folder. Restart the server. The folder `plugins/Negativity` should appear, with all config files.
 
-2) Restart the server. The folder `plugins/Negativity` should appear, with all config files.
+# Install on Minestom
 
-3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#configuration-instructions)
+Put the jar on the `extensions` folder. Restart the server. The folder `extensions/Negativity` should appear, with all config files.
 
-# Install on Sponge
+# Install on Fabric
 
-1) Put the jar on the `mods` folder.
+**Important: please, follow instructions.**
 
-2) Restart the server. The folder `config/Negativity` should appear, with all config files.
+As ViaVersion, you need a second plugin which correspond to your fabric version. Actually, you need to choose latest build [here](https://github.com/Elikill58/NegativityFabric/actions/workflows/build.yml) then download for your version. In the futur, they will be available on curseforge.
 
-### If it doesn't
-(server crash at startup):
+Then, put the Negativity jar AND the NegativityFabric jar on `mods` folder. Restart the server. The folder `config/Negativity` should appear, with all config files.
 
-- Open `Negativity.jar` as archive ZIP
-- Remove all `com/elikill58/spigot<Number>` folder such as `com/elikill58/spigot17`, `com/elikill58/spigot18`...
-- Restart the server
+# Install on Sponge 7
 
-3) Now you can follow [Configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#configuration-instructions)
+1) Download file [here](https://github.com/Elikill58/Negativity/actions/workflows/build-sponge7.yml)
+
+2) Put the jar on the `mods` folder.
+
+3) Restart the server. The folder `config/Negativity` should appear, with all config files.
+
+# Install on Sponge 8 & 9
+
+Put the jar on the `mods` folder. Restart the server. The folder `config/Negativity` should appear, with all config files.
 
 # Install on Bungeecord
 
@@ -37,8 +44,6 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 
 3) Now, go all all connected servers **which have to detect cheat** and, for all of them, follow [Spigot installation](https://github.com/Elikill58/Negativity/wiki/Installation#install-on-spigot-or-fork-like-paperpurpur) or [Sponge installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-sponge). For servers where you don't want to detect cheater, you can just ignore it.
 
-4) Finally, you can follow [Proxy configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#proxy-configuration-instructions)
-
 # Install on Velocity
 
 1) Put the jar on the `plugins` folder.
@@ -46,8 +51,6 @@ The same jar is used for __ALL platforms__. You just have to copy/paste the same
 2) Restart the server. The folder `plugins/Negativity` should appear, with all config files.
 
 3) Now, go all all connected servers **which have to detect cheat** and, for all of them, follow [Spigot installation](https://github.com/Elikill58/Negativity/wiki/Installation#install-on-spigot-or-fork-like-paperpurpur) or [Sponge installation](https://github.com/Elikill58/Negativity/wiki/Installation#Install-on-sponge). For servers where you don't want to detect cheater, you can just ignore it.
-
-4) Finally, you can follow [Proxy configurations instructions](https://github.com/Elikill58/Negativity/wiki/Installation#proxy-configuration-instructions)
 
 # Proxy configuration instructions
 
