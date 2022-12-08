@@ -2,7 +2,9 @@
 
 Negativity has an API. You can check javadoc [here](https://javadoc.negativity.fr/) (old = v1.10 or older).
 
-There is 2 major versions of API. Check below for more.
+There is 2 major versions of API :
+- [V1 (1.X.X - free)](https://github.com/Elikill58/Negativity/wiki/API/#api-for-v1-1xx---free)
+- [V2 (2.X.X - premium)](https://github.com/Elikill58/Negativity/wiki/API/#api-for-v2-2xx---premium)
 
 But, there is common API for both major version.
 
@@ -29,6 +31,8 @@ Then, edit `Translation.provider` in config, set your own factory ID. Now, it wi
 
 # API for V1 (1.X.X - free)
 
+There is no easy way to include it in your classpath with maven/gradle thing. You should do it yourself.
+
 At the beginnning, like they wasn't any API, I just create some events to enable other people to manage Negativity's action.
 
 So, now there is [events](https://github.com/Elikill58/Negativity/wiki/Events-(v1)) and [NegativityPlayer](https://github.com/Elikill58/Negativity/wiki/NegativityPlayer#platformnegativityplayer-v1) which enable you to get and edit Negativity data.
@@ -38,6 +42,39 @@ The API is according to the platform. For example, you have to call the good Neg
 You can also use Universal options.
 
 # API for V2 (2.X.X - premium)
+
+To add the plugin to your classpath, you can use [jitpack](https://jitpack.io/):
+
+**Gradle**
+```gradle
+ maven {
+    name = 'jitpack'
+    url = 'https://jitpack.io/'
+}
+
+dependencies {
+    compileOnly 'com.github.Elikill58:Negativity:v2-SNAPSHOT'
+}
+```
+
+**Maven**
+```xml
+<repositories>
+   <repository>
+      <id>jitpack</id>
+      <url>https://jitpack.io/</url>
+   </repository>     
+</repositories>
+
+<dependencies>
+   <dependency>
+      <groupId>com.github.Elikill58</groupId>
+      <artifactId>Negativity</artifactId>
+      <version>v2-SNAPSHOT</version>
+      <scope>provided</scope>
+   </dependency>
+</dependencies>
+```
 
 V2 have a big internal change :
 
