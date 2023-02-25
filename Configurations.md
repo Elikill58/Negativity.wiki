@@ -120,10 +120,34 @@ You can save account data thanks to 2 ways:
 - `alert_to_kick` : The number of alert needed to be kicked.
 - `check_in_verif` : If true, we will check the cheat in verification. Else, it will not be showed (and calculated) in summary.
 
+**Since Negativity 2.6.1**, you can have some config in the general config file :
+```yml
+# This apply to absolutly ALL checks: cheats and special
+config_all:
+  # Config for bedrock users
+  bedrock:
+    disabled: false
+  # Config for java users
+  java:
+    disabled: false
+
+  # Options only available for cheats
+  cheats:
+    kick:
+      active: false
+    set_back:
+      active: false
+```
+
 ### Bedrock config
 
 If you are using floodgate & geyser to support bedrock user, you have few options (actually one). In the `bedrock` section (not always in file), you can use:
 - `disabled`: Disabling all check for bedrock users
+
+### Java config
+
+As bedrock config, you can do the opposite for java users (since Negativity 2.6.1):
+- `disabled`: Disabling all check for java users
 
 Some specific configuration, according to the cheat:
 ### Forcefield
