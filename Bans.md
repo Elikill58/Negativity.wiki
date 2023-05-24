@@ -119,13 +119,25 @@ If you want to see different item according to permission, you can set multiple 
 
 Like each processor have own working system, some of them don't have some features.
 
-The "BanAll" indicator, show you if the processor is compatible with alt ban system.
+The "BanAll" indicator, show you if the processor is compatible with **alt ban system**.
+
+| Processor name |    ID      | Platform | Ban all | Comment                                                                    |
+| -------------- | ---------- | -------- | ------- | -------------------------------------------------------------------------- |
+| File           | `file`     | All      | Not yet | [More details](https://github.com/Elikill58/Negativity/wiki/Bans#file)     |
+| Database       | `database` | All      | Yes     | [More details](https://github.com/Elikill58/Negativity/wiki/Bans#database) |
+| Command        | `command`  | All      | Unknow  | [More details](https://github.com/Elikill58/Negativity/wiki/Bans#command) |
+| AdvancedBan | `advancedban` | All*     | No      | Uses [AdvancedBan](https://www.spigotmc.org/resources/8695/)               |
+| LiteBans       | `litebans` | All*     | Yes     | Uses [LiteBans](https://www.spigotmc.org/resources/3715/) |
+| Bukkit         | `bukkit`   | Spigot   | No      | Uses Bukkit's ban system (which by extension is vanilla's one).            |
+| Sponge         | `sponge`   | Sponge   | No      | Uses Sponge's BanService (which delegates to the vanilla system by default). |
+| MaxBans        | `maxbans`  | Spigot   | Yes     | Uses [MaxBans](https://dev.bukkit.org/projects/maxbans)                    |
+|ProfessionalBans|`professionalbans`|Spigot & Bungeecord|Yes| **Reserved to v2**. Uses [ProfessionalBans](https://www.spigotmc.org/resources/63657/) |
+|UltraPunishments|`ultrapunishments`|Spigot|Yes    | **Reserved to v2**. Uses [UltraPunishments](https://www.spigotmc.org/resources/63511/) |
+| DkBans         | `dkbans`|Spigot & Bungeecord|Yes| **Removed after 2.5**. Uses [DkBans](https://www.spigotmc.org/resources/52570/) |
+
+*All platforms where the plugin is, but Negativity doesn't ask for specific one.
 
 ### File
-
-ID: `file`
-Platform: All.
-BanAll: Not yet.
 
 Stores bans on the local filesystem. Useful if you only have one server.
 
@@ -134,20 +146,12 @@ Its configuration is located in the main config file, under `ban.file`:
 
 ### Database
 
-ID: `database`
-Platform: All.
-BanAll: Yes.
-
 Stores bans in a database. Requires a valid database configuration.
 
 Its configuration is located in the main config file, under `ban.database`:
 - `log_bans`: whether old bans (expired or manually revoked) should be kept. Defaults to `true`.
 
 ### Command
-
-ID: `command`
-Platform: All.
-BanAll: Unknow.
 
 Executes bans via custom commands. Since this one only uses commands it does not support logged bans.
 
@@ -169,71 +173,6 @@ Each command can contain the following placeholders:
 - `%gm%`: the gamemode of the player
 - `%walk_speed%`: the speed at which the player should walk
 
-### Bukkit
-
-ID: `bukkit`
-Platform: Spigot.
-BanAll: No.
-
-Uses Bukkit's ban system (which by extension is vanilla's one).
-
-### MaxBans
-
-ID: `maxbans`
-Platform: Spigot.
-BanAll: Yes.
-
-Uses [MaxBans](https://dev.bukkit.org/projects/maxbans).
-
-### AdvancedBan
-
-ID: `advancedban`
-Platform: Spigot & Bungeecord.
-BanAll: No.
-
-Uses [AdvancedBan](https://www.spigotmc.org/resources/8695/).
-
-### LiteBans
-
-ID: `litebans`
-Platform: Spigot & Bungeecord.
-BanAll: Yes.
-
-Uses [LiteBans](https://www.spigotmc.org/resources/3715/).
-
-### DkBans
-
-ID: `dkbans`
-Platform: Spigot & Bungeecord.
-BanAll: Yes.
-Until: `2.5` (included)
-
-Uses [DkBans](https://www.spigotmc.org/resources/52570/).
-
-### ProfessionalBans (reserved to v2)
-
-ID: `professionalbans`
-Platform: Spigot & Bungeecord.
-BanAll: Yes.
-
-### UltraPunishments (reserved to v2 - since 2.4.2)
-
-ID: `ultrapunishments`
-Platform: Spigot.
-BanAll: Yes.
-
-Uses [ProfessionalBans](https://www.spigotmc.org/resources/63657/).
-
-### Sponge
-
-ID: `sponge`
-Platform: Sponge.
-BanAll: No.
-
-Uses Sponge's BanService (which delegates to the vanilla system by default).
- Ban plugins usually provide their own service implementation.
-
-However, it has the drawback of not supporting logged bans.
 
 ## I want my own processor !
 
