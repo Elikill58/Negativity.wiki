@@ -1,42 +1,25 @@
 # Webhook
 
-It's used to send message to others platforms at specific moments. For exemple, when player cheat/report/...
+Enable to send messages as alerts to other platforms.
 
-To use it, enable it in config by setting `enable` to true.
+You can edit them at end of `config.yml` file. **To check if they are working, use `/n webhook`.**
 
-To check if they are working, use `/n webhook`.
+# Common configuration
+
+All webhooks have similar configuration:
+- You can disable a type by set `enabled` to false.
+- You can change the cooldown for each type with `cooldown`.
 
 # Available webhooks types
 
-There is currently only discord ...
-
 ## Discord
 
-Before starting, you need to create a new webhook on discord for the needed channel _(Right click on channel -> 'Edit channel' -> 'Manage webhook' -> 'New webhook')_. Then, put the URL into `url` value.
+### How to create it ?
 
-You can set a general cooldown between 2 messages from same player with `cooldown` (in millisecond). Set 0 to disable. (since 2.4.2)
+You need to create a new webhook on discord for the needed channel : _(Right click on channel -> 'Edit channel' -> 'Manage webhook' -> 'New webhook')_.
+Then, put the URL into `url` value.
 
 ### Common behavior of all message type
-
-Firstly, you can disable a type by set `enabled` to false.
-
-You can change the cooldown for each type with `cooldown`. This override the global one _-if specificied-_. (since 2.4.2)
-
-You can use some placeholders in all messages :
-```
-%name% : Name of the player which procude the message
-%uuid% : UUID of the player which procude the message
-%ip% : IP of the player which produce the message
-%date% : Date when the player procude the message
-%sender% : The sender of the message (such as banner or reporter)
-%ping% : The ping of the player
-%world% : The world of the player
-%server_name% : The name of the server where the player is
-%server_version% : Version of the server
-%player_version% : Version of the player
-%tps% : Actual server TPS
-```
-(If one or more placeholders are not available, upgrade to newer version)
 
 So, this is all options :
 - `username` : The name used for the webhook sender. Default: "Negativity"
@@ -63,7 +46,50 @@ So, this is all embed options :
     - `link` : A link to the author
     - `icon` : A link to the icon picture
 
-### Alert
+## Telegram
+
+### How to create it ?
+
+You need 2 things: the bot token (who send the message) and the chat id (where send it).
+
+1) **The bot token** :
+- DM [`@BotFather`](https://t.me/BotFather)
+- Do /start
+- Answer to questions
+- Do /token
+- Here you have the token ! Now use it and keep it safely.
+
+2) **The chat id** : You can lot of way to do get it, but mostly you can invite bot that said the ID. For example [`@raw_data_bot`](https://t.me/raw_data_bot)
+
+> It failed to send message to the given ID.
+
+- Check by going to `https://api.telegram.org/bot<TOKEN>/getme`. If you have good result, the issue is from the chat id.
+- Try with "-" or "+" at begin of chat id. If can help to find if it's a personnal discussion or group one.
+
+### Common behavior of all message type
+
+In writing...
+
+# All placeholders
+
+## General ones
+
+You can use some placeholders in all messages :
+```
+%name% : Name of the player which procude the message
+%uuid% : UUID of the player which procude the message
+%ip% : IP of the player which produce the message
+%date% : Date when the player procude the message
+%sender% : The sender of the message (such as banner or reporter)
+%ping% : The ping of the player
+%world% : The world of the player
+%server_name% : The name of the server where the player is
+%server_version% : Version of the server
+%player_version% : Version of the player
+%tps% : Actual server TPS
+```
+
+## Alert
 
 For alert, there is a specific content possible: `content_first`. It's the `content` message, but showed only for the first time the player create webhook. It's made to write specific message, tag some roles or users. If not present, the `content` message will be used.
 
@@ -72,17 +98,17 @@ Placeholders available for alert message only :
 - `%amount%` : Amount of alert made by player
 - `%reliability%` : Reliability of the cheat
 
-### Ban
+## Ban
 
 Placeholders available for report message only :
 - `%reason%` : The reason of the ban
 
-### Kick
+## Kick
 
 Placeholders available for kick message only :
 - `%reason%` : Name of the banned player
 
-### Report
+## Report
 
 Placeholders available for report message only :
 - `%reason%` : Name of the banned player
