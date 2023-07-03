@@ -123,6 +123,7 @@ The "BanAll" indicator, show you if the processor is compatible with **alt ban s
 
 | Processor name |    ID      | Platform | Ban all | Comment                                                                    |
 | -------------- | ---------- | -------- | ------- | -------------------------------------------------------------------------- |
+| Proxy          | `proxy`    | All not proxy | Depend | [More details](https://github.com/Elikill58/Negativity/wiki/Bans#proxy)     |
 | File           | `file`     | All      | Not yet | [More details](https://github.com/Elikill58/Negativity/wiki/Bans#file)     |
 | Database       | `database` | All      | Yes     | [More details](https://github.com/Elikill58/Negativity/wiki/Bans#database) |
 | Command        | `command`  | All      | Unknow  | [More details](https://github.com/Elikill58/Negativity/wiki/Bans#command) |
@@ -136,6 +137,12 @@ The "BanAll" indicator, show you if the processor is compatible with **alt ban s
 | DkBans         | `dkbans`|Spigot & Bungeecord|Yes| **Removed after 2.5**. Uses [DkBans](https://www.spigotmc.org/resources/52570/) |
 
 *All platforms where the plugin is, but Negativity doesn't ask for specific one.
+
+## Proxy
+
+The proxy ban processor is simple: it send all ban request from backend server (Spigot/Sponge/Minestom/etc) to the proxy. Then, it's the proxy that manage it.
+
+The ban is applied according to the proxy config, it means you need to config the proxy. The processor should be what you want to use (a plugin like Litebans, Negativity's solution like file/command/database etc)
 
 ### File
 
