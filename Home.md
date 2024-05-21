@@ -30,9 +30,9 @@ Read the [Permissions page](Permissions).
 
 ## I'm on sponge, and wtf ?
 
-Yes, the [Sponge Ore](https://ore.spongepowered.org/Elikill58/Negativity) is old. But it's for the free version (v1). Actually, it's just bug fix. No false flag :
+Yes, the [Sponge Ore](https://ore.spongepowered.org/Elikill58/Negativity) is old. But it's for the free version (v1). Because:
 - Too few people on sponge. There is only 2 AntiCheat, [Guardian](https://github.com/connorhartley/guardiansponge) and my own. So, I'm 1st between 2, and the second isn't active since 2018...
-- The v2 (premium) support Sponge. Also, it will support sponge API 8, API 9 etc...
+- The v2 (premium) support Sponge. Also, it also has support for Sponge API 8, API 9 etc...
 
 **Why ? How that's possible ?**
 
@@ -47,7 +47,7 @@ That's cool !
 ## How can I support you ?
 
 You can:
-- give me 5 stars on [spigot](https://www.spigotmc.org/resources/48399).
+- Give me 5 stars on spigot: [Negativity V1](https://www.spigotmc.org/resources/48399) | [Negativity V2](https://spigotmc.org/resources/86874/).
 - star the project on [Ore](https://ore.spongepowered.org/Elikill58/Negativity) and like it on the [Sponge Forums](https://forums.spongepowered.org/t/negativity-its-an-advanced-anticheat-detection/26098).
-- give me some money via my [PayPal](https://paypal.me/Arpet) or [Tipeee](https://tipeee.com/elikill58).
+- Give me some money via my [Tipeee](https://tipeee.com/elikill58).
 <3
